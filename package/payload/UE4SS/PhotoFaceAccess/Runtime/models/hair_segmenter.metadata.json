@@ -1,0 +1,25 @@
+{
+  "original_sha256": "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84",
+  "graph_sha256": "b77d4bcc5f8b7c4ac1cfae65a1af57fc4515c6358a8e1c6a229dbb8ea3bfb0f3",
+  "associated_files": [
+    {
+      "name": "labels.txt",
+      "source": "hair_segmenter.labels.txt",
+      "sha256": "0eb0fc074620775afe3908655e9ce6d55d132394e1e4a68b72b0adbee1cdac51",
+      "date_time": [
+        2023,
+        4,
+        26,
+        3,
+        27,
+        0
+      ],
+      "compress_type": 0,
+      "create_system": 3,
+      "create_version": 20,
+      "extract_version": 20,
+      "external_attr": 25165824,
+      "internal_attr": 0
+    }
+  ]
+}

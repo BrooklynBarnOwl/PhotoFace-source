@@ -1,0 +1,150 @@
+PhotoFace 0.2.0-rc.1 - community compatibility + feature patch (patch 2)
+=========================================================================
+
+This is the 0.2.0-rc.1 release with the files below changed or added, and
+SHA256SUMS.json updated to match them. Everything else (Python, face-deps,
+models, LEGAL, Install/Uninstall/Diagnose) is byte-identical to rc.1.
+Install exactly as before: extract the whole ZIP, run Install.cmd.
+COMPAT-PATCH.diff is a unified diff of every change against the original rc.1.
+
+Tested live on the current inZOI build (Character Studio, Focus Edit Mode),
+one feature at a time on a real character, each change undone afterwards.
+Match All has not yet been re-run end to end with every fix together.
+
+Changed files
+-------------
+payload/UE4SS/PhotoFaceAccess/Runtime/game_mcp.py          (patch 1)
+payload/UE4SS/PhotoFaceAccess/Runtime/photo_service.py
+payload/UE4SS/PhotoFaceAccess/Runtime/hair_service.py
+payload/UE4SS/PhotoFaceAccess/Runtime/hair_matching.py
+payload/UE4SS/PhotoFaceAccess/Runtime/native_measurements.py
+payload/UE4SS/PhotoFaceAccess/Runtime/localization.py
+payload/UE4SS/PhotoFaceAccess/Runtime/locales.json
+payload/UE4SS/PhotoFaceAccess/Scripts/hair-visibility.lua
+payload/UE4SS/PhotoFaceAccess/Scripts/frontend-native-input.lua
+payload/Native/PhotoFace_9CYVRD/lua/B1/Main.lua
+payload/Native/PhotoFace_9CYVRD/ui/FaceProbe/app.js
+payload/Native/PhotoFace_9CYVRD/ui/FaceProbe/i18n.js
+New files
+---------
+payload/UE4SS/PhotoFaceAccess/Runtime/look_service.py   (skin/makeup/eyes/brows/hair colour/presets)
+payload/UE4SS/PhotoFaceAccess/Runtime/look_analysis.py  (photo measurements for the above)
+SHA256SUMS.json (entries for the files above only)
+
+
+1) Game API compatibility (game_mcp.py)  - unchanged from patch 1
+------------------------------------------------------------------
+The game's MCP server (127.0.0.1:11212) no longer lists screenshot_capture,
+game_get_state, uimod_*, luamod_mount, data_table_get_all, etc. as tools;
+they are only reachable through the 'cli_call' gateway under dotted ids
+(screenshot.capture, game.get_state, data.table_get_all, ...) with
+lower-case parameter names. rpc() translates old names to cli_call only when
+the game does not expose them natively, so older builds behave as before.
+
+2) Stability fixes
+------------------
+- Helper never exits after the game closes (Steam showed "Running"): when
+  game_get_state fails, the helper checks tasklist for the game exe and
+  returns if it is gone. The image cache is cleared on exit.
+- Freeze/hang on main menu and on game close fixed.
+- A stale editor component after a game restart: command() retries once
+  after requesting bridge rediscovery when an error mentions "discover".
+- Main.lua: FH_FALLBACK / fh_slot were used before their definition
+  ("accessing undefined variable FH_FALLBACK"); moved above build_facehair.
+- More than 256 installed hairstyles (with mods) overflowed the candidate
+  cap; raised to 512.
+- Inhomogeneous symmetry groups crashed numpy; groups are padded.
+- Photos are only ever read/copied, never moved.
+
+3) UI
+-----
+- Toolbar icon only shows on the Face tab (helper writes face_tab.cfg from
+  ui.get_tree, looking for WBP_CharacterCustomize_Face_v2) or while busy.
+  The icon opens Focus Edit Mode on the Face tab.
+- "Load 1+ photos" with EXIF auto-rotate, a file list under the button, and
+  a clear "no photo loaded" message.
+- One row per feature: Match on the left, Undo on the right.
+- Match All, Cancel, Force Symmetry Mode, Restore original (Confirm/Cancel),
+  Find best preset + Undo preset, accurate footer.
+- Result notes: anything skipped or approximated is reported at the end
+  instead of failing the run (see 5).
+- Busy curtain: a full-screen overlay (fades in/out, held 2.5 s) while the
+  helper is working and its heartbeat is fresh, so the user doesn't see hair
+  and head rebuilds flicker (photosensitivity). PhotoFace's own captures use
+  show_ui=false, so the curtain never affects measurements.
+
+4) Hair kept hidden steadily (hair-visibility.lua)
+--------------------------------------------------
+The original only toggled SetVisibility, and every base-head swap / preset /
+hair change rebuilds the head and turns the hair back on, so it flashed many
+times a second during Find best preset and Match All. Now:
+- SetHiddenInGame(true) as well (a rebuild does not reset it),
+- NotifyOnNewObject hides a brand-new 'Hair' SkeletalMeshComponent at once,
+- a 16 ms loop re-asserts the known renderers (no object search),
+- the original state is always recorded as visible (never a state
+  PhotoFace itself set), and a transient error no longer shows the hair;
+  it comes back only when the helper's lease ends.
+- Main.lua also re-hides the hair right after RefreshAll in look apply and
+  set_all (keep_hair_hidden).
+Note: a RefreshAll RegisterHook is attempted but fails harmlessly on this
+build. UE4SS Lua scripts only reload on game start or Ctrl+R in the game.
+
+5) Match All / Find best preset never abort the run
+---------------------------------------------------
+Each step runs in a wrapper that logs the error to worker-errors.log, skips
+that step and continues; skipped steps are listed in the final message.
+Cancel still stops everything.
+
+6) Hairstyle matching (hair_service.py, hair_matching.py)
+---------------------------------------------------------
+- Installed modded hairstyles are matched too (mods add rows to the same
+  tables, so only loaded mods appear; mod mesh paths don't start with
+  /Game/ or /E##/).
+- Hair length from the photo (face heights below the chin, cropped flag,
+  loose-beside-the-face flag). Candidates two length classes away are
+  dropped; a length penalty and a small "tied style vs loose hair" penalty
+  are added to the silhouette score.
+- One trial session for the whole search; the original hair is restored
+  once at the end.
+- Fallback: if nothing passes the threshold, the closest style is applied
+  and reported; if even that fails, the original hair is kept, the run
+  continues, and the final message says no similar hair was found.
+- Eyebrows and facial hair are matched with the hairstyle, each guarded so
+  a failure there doesn't undo the hair.
+
+7) Look matching (look_service.py, look_analysis.py - new)
+----------------------------------------------------------
+All changes go through the bridge's look session (begin/apply/cancel/
+commit/undo) so each row's Undo restores the exact previous values.
+- Skin tone, freckles, moles:
+  freckles = dots on the cheeks minus dots on the forehead, off the face
+  outline and eye corners; below a density floor the result is "none", and
+  freckles are only applied when clearly better than none. Moles are only
+  changed when the photo actually shows one and the face is at least 300 px
+  wide; candidates covering >1% of the face are rejected (previously a
+  large "mole" texture looked like vitiligo). Makeup areas are excluded.
+- Eye colour: iris ring 0.42-0.78 of the radius, top lid excluded,
+  45-95th percentile; white balance is applied to the photo only.
+- Makeup: tries every installed lip, blush and eyeliner item, including
+  modded ones.
+- Eyebrows: shape map from a window centred on the brow landmarks,
+  normalised against its own brightness, lids and outside-face masked;
+  weighted distance against each brow, rendered at the photo's angle.
+- Hair colour: the photo's hair is clustered in Lab; the overall (base)
+  colour is applied first to all colour keys, then accents (dip-dye /
+  ombre) through 2ndColor + 2ndColorPosition, kept only if they clearly
+  improve the match without spoiling the base; otherwise reset and noted.
+  Each hair mesh handles tips/highlights differently, so for modded hair
+  only the overall colour is applied. Brow strength is raised if the brows
+  stay lighter than the hair.
+- Find best preset: scores the current face first, samples up to 30
+  presets of the current head type only (swapping head type made faces
+  look heavier / a different ethnicity), and keeps the current face unless
+  a preset is clearly better (margin 0.92). Fullness is tried at current,
+  preset and midpoint.
+
+8) Bridge additions (Main.lua)
+------------------------------
+New ops: 'hairs' (hair scalar parameters), facehairv takes optional scalars,
+haircolor restore also restores eyebrow / facial hair strength,
+pf_look_dump (read-only state dump used by look_service).

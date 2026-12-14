@@ -1,0 +1,66 @@
+PhotoFace 0.1.1-alpha — license and attribution index
+
+PhotoFace application files are covered by PHOTOFACE-PERMISSIONS.txt. They do not
+replace or restrict any license governing a third-party component.
+
+Python 3.12.14: payload/UE4SS/PhotoFaceAccess/Python/LICENSE.txt (PSF and incorporated
+notices), WINDOWS-CRT-LICENSE.txt, and LEGAL/CPython-3.12-other-licenses.rst.
+The Microsoft runtime binary conditions apply only to those Microsoft binaries.
+OpenSSL, libffi, Expat and Tcl/Tk supplemental notices are in LEGAL; Tcl/Tk's original
+license.terms files are also retained in the Python/tcl tree. SQLite is public domain;
+its original public-domain status is documented at https://sqlite.org/copyright.html.
+
+The exact Python package versions and their original license locations are indexed
+in DEPENDENCIES.json. Full original license files remain beside their packages:
+MediaPipe 0.10.21 — Apache-2.0 (modified package initializers; see MODIFICATIONS.txt).
+NumPy 1.26.4 / SciPy 1.14.1 — BSD-3-Clause, with separately identified bundled
+OpenBLAS, LAPACK, GCC runtime and libquadmath notices in their full LICENSE.txt files.
+Pillow 13.0.0 — MIT-CMU and the wheel's bundled image-library notices.
+Protobuf 4.25.9 — BSD-3-Clause, with upstream security fix backported.
+Abseil Python 2.5.1 — Apache-2.0. attrs 26.1.0 — MIT.
+FlatBuffers 25.12.19 — Apache-2.0 (full text additionally in LEGAL/Apache-2.0.txt).
+
+MediaPipe's native binding requires OpenCV 3.4.10's native DLL. OpenCV's BSD license,
+third-party notices and the Intel IPP EULA are included in LEGAL. The separate OpenCV
+Python/FFmpeg plugin package is NOT distributed or used to open input photos.
+RGB image decoding is performed by the current Pillow build with an explicit
+JPEG/PNG/WebP format allowlist. The native DLL still incorporates its own upstream
+components; their licenses remain applicable.
+
+Google's Face Landmarker graphs and weights are unchanged; empty archive trailers are omitted, as documented below. The three official model
+cards identify Apache-2.0; authors, source links, original bundle hash and member
+hashes are recorded in LEGAL/MODEL-LICENSES.txt and Runtime/models/manifest.json.
+The container is reconstructed in memory from these members; model weights are not
+modified. Model interpretation and normalization code is PhotoFace application code.
+
+Corresponding source material for the mathematical binary components is distributed
+as PhotoFace-0.1.1-sources.zip, alongside the main download on the SAME Nexus page.
+It contains the OpenBLAS source revisions, GCC 10.3.0 source (including libquadmath
+and libgfortran) and build material. It must remain available with this binary release.
+It is not needed for installation. Full LGPL-2.1 and GCC exception texts are in LEGAL.
+The user's rights to inspect, modify, reverse engineer for debugging modifications,
+replace and relink applicable third-party libraries are not restricted by PhotoFace.
+No promise of bit-for-bit reproducible rebuilding is made.
+
+UE4SS is a separate dependency, not redistributed in this download.
+No game executable, game asset mesh, DNA scan, personal photograph, personal face
+preset, model training data or proprietary MetaHuman export is redistributed.
+Source notices and trademarks identify their owners and do not imply endorsement.
+
+0.1.2-rc.1 packaging changes (2026-10-31): unused legacy MediaPipe solution
+model assets and SciPy's compressed ECG demonstration data are omitted. PhotoFace
+does not use those features. Face Detector and Face Landmarks Detector retain
+their complete original TFLite flatbuffer graphs and weights; only their empty
+22-byte ZIP end records were removed. No associated files or weights were removed
+from the active models. Original/new hashes are in LEGAL/MODEL-PACKAGING.json.
+Runtime native code binaries are unchanged; model container packaging is modified.
+
+PhotoFace 0.2.0-rc.1 additional model: Google's Hair Segmenter, float32, version 1.
+Apache License 2.0; the full license is in LEGAL/Apache-2.0.txt. Model card:
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20-%20Hair%20Segmentation.pdf
+Origin and original SHA256 are in LEGAL/hair-model-origin.json.
+The original TFLite graph and its associated labels.txt are openly unpacked as
+Runtime/models/hair_segmenter.tflite and hair_segmenter.labels.txt. Metadata and
+hashes are in hair_segmenter.metadata.json. They are reconstructed in memory to
+the exact original model bytes, with checksum verification; no weights or labels
+are modified. No model download occurs when installing or running PhotoFace.

@@ -1,0 +1,93 @@
+{
+  "changes": [
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/face_detection/face_detection_full_range_sparse.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "2c3728e6da56f21e21a320433396fb06d40d9088f2247c05e5635a688d45dfe1"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/face_detection/face_detection_short_range.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "bbff11cebd1eb27a1e004cae0b0e63ec8c551cbf34a4451148b4908b8db3eca8"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/face_landmark/face_landmark.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "1055cb9d4a9ca8b8c688902a3a5194311138ba256bcc94e336d8373a5f30c814"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/face_landmark/face_landmark_with_attention.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "e06a804e0144f9929eda782122916b35d60c697c3c9344013ca2bbe76a6ce2b4"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/hand_landmark/hand_landmark_full.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "11c272b891e1a99ab034208e23937a8008388cf11ed2a9d776ed3d01d0ba00e3"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/hand_landmark/hand_landmark_lite.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "048edd3645c9bf7397d19a9f6e3a42957d6e414c9bea6598030a2e9b624156e6"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/holistic_landmark/hand_recrop.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "67d996ce96f9d36fe17d2693022c6da93168026ab2f028f9e2365398d8ac7d5d"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/iris_landmark/iris_landmark.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "d1744d2a09c25f501d39eba4faff47e53ecca8852c5ce19bce8eeac39357521f"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/palm_detection/palm_detection_full.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "1b14e9422c6ad006cde6581a46c8b90dd573c07ab7f3934b5589e7cea3f89a54"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/palm_detection/palm_detection_lite.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "e9a4aaddf90dda56a87235303cf00e4c2d3fb28725f68fd88772997dac905c18"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/pose_detection/pose_detection.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/pose_landmark/pose_landmark_full.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/selfie_segmentation/selfie_segmentation.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "9ee168ec7c8f2a16c56fe8e1cfbc514974cbbb7e434051b455635f1bd1462f5c"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe/modules/selfie_segmentation/selfie_segmentation_landscape.tflite",
+      "action": "omitted unused legacy solution model",
+      "original_sha256": "a77d03f4659b9f6b6c1f5106947bf40e99d7655094b6527f214ea7d451106edd"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/scipy/misc/ecg.dat",
+      "action": "omitted unused compressed ECG example data",
+      "original_sha256": "f20ad3365fb9b7f845d0e5c48b6fe67081377ee466c3a220b7f69f35c8958baf"
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/models/face_detector.tflite",
+      "action": "removed empty 22-byte ZIP trailer; flatbuffer and weights byte-for-byte unchanged",
+      "original_sha256": "b4578f35940bf5a1a655214a1cce5cab13eba73c1297cd78e1a04c2380b0152f",
+      "packaged_sha256": "b8658ef58ba0d0aefda8d30e24a5dc9edc313537acee265dba24a3eda28f68ba",
+      "graph_bytes": 229724
+    },
+    {
+      "path": "payload/UE4SS/PhotoFaceAccess/Runtime/models/face_landmarks_detector.tflite",
+      "action": "removed empty 22-byte ZIP trailer; flatbuffer and weights byte-for-byte unchanged",
+      "original_sha256": "c7d54204ce0448474c7f3fa9af494787c0965cbdd6f20fc72867e43046bd43d5",
+      "packaged_sha256": "fc789ca0559c658b7bf8f93f6e1d490ddfab08ca9667b5c6b483032678c4747d",
+      "graph_bytes": 2553568
+    }
+  ]
+}

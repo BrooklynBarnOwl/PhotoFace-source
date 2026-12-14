@@ -1,0 +1,18 @@
+PhotoFace application permissions
+
+You may download, install and use PhotoFace to create and edit your own characters,
+and make private modifications to the PhotoFace application files. No license fee
+is required for these uses. The application is provided AS IS, without a warranty
+of likeness, fitness for a particular purpose, continued game compatibility or support.
+
+No general permission is granted here to reupload, sell or redistribute the original
+PhotoFace application as your own work, or to publish modified application builds;
+obtain permission from the mod's author for those activities. Publicly sharing a
+character you create does not redistribute the PhotoFace tool itself.
+
+These application permissions never override third-party licenses. Every right
+required or granted by a bundled open-source license, including source access,
+modification, replacement, relinking and reverse engineering for debugging those
+modifications, remains available. See THIRD-PARTY-NOTICES.txt, DEPENDENCIES.json and
+LEGAL. Models and third-party libraries are not relicensed under these application
+permissions. Game content and characters remain subject to the game's own terms.

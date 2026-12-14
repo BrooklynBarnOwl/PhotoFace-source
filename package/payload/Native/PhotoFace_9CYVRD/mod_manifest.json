@@ -1,0 +1,23 @@
+{
+  "ProjectName": "PhotoFace_9CYVRD",
+  "FriendlyName": "PhotoFace",
+  "Description": "Editable face fitting and local game-hairstyle matching from photographs. Release candidate.",
+  "Author": "",
+  "Version": "0.2.0-rc.1",
+  "Url": "",
+  "Dependencies": [],
+  "Assets": [],
+  "Maps": [],
+  "NonAssets": [
+    "/lua/lua_manifest.json",
+    "/ui/uimod_apps.json",
+    "/lua/B1/Main.lua",
+    "/lua/B2/Main.lua",
+    "/ui/FaceProbe/app.js",
+    "/ui/FaceProbe/i18n.js",
+    "/ui/FaceProbe/index.html",
+    "/ui/FaceProbe/uimod_manifest.json",
+    "/ui/FaceProbe/window.js"
+  ],
+  "FileChecksums": []
+}

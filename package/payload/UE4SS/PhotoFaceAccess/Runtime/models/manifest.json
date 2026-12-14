@@ -1,0 +1,10 @@
+{
+  "source": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+  "members": {
+    "face_detector.tflite": "b8658ef58ba0d0aefda8d30e24a5dc9edc313537acee265dba24a3eda28f68ba",
+    "face_landmarks_detector.tflite": "fc789ca0559c658b7bf8f93f6e1d490ddfab08ca9667b5c6b483032678c4747d",
+    "geometry_pipeline_metadata_landmarks.binarypb": "bdbcda96dfcb7da883da124aaa2c55dee49770d934f0fcc71747f8c21bdc75b4",
+    "face_blendshapes.tflite": "4f36dded049db18d76048567439b2a7f58f1daabc00d78bfe8f3ad396a2d2082"
+  },
+  "packaging_notice": "Empty ZIP trailers omitted; TFLite graphs and weights unchanged. See LEGAL/MODEL-PACKAGING.json."
+}

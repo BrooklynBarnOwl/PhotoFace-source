@@ -1,0 +1,1 @@
+0.2.0-rc.1: integrated game tests, exact restore and isolated installer checks passed. Independent PC test remains unverified. See RELEASE-VERIFICATION.json.

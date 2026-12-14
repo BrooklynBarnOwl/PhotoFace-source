@@ -1,0 +1,32 @@
+Face Landmarker bundle, official version 1. Copyright Google and the model authors.
+The model graphs and weights are unchanged; empty archive trailers are omitted.
+Model files were extracted from the official bundle;
+PhotoFace reassembles the container in memory, avoiding nested ZIP archives in the download.
+All three model cards explicitly identify Apache License, Version 2.0:
+BlazeFace Short Range (Valentin Bazarevsky):
+https://storage.googleapis.com/mediapipe-assets/MediaPipe%20BlazeFace%20Model%20Card%20(Short%20Range).pdf
+Face Mesh V2 (Geng Yan, Ivan Grishchenko):
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MediaPipe%20Face%20Mesh%20V2.pdf
+Blendshape V2 (Ivan Grishchenko, Geng Yan, Andrei Zanfir, Eduard Gabriel Bazavan):
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Blendshape%20V2.pdf
+Full license: Apache-2.0.txt. Per-file hashes: Runtime/models/manifest.json.
+Official source bundle and its SHA-256: model-origin.json.
+This tool estimates landmarks; it does not identify or authenticate a person.
+
+0.1.2-rc.1 packaging changes (2026-10-31): unused legacy MediaPipe solution
+model assets and SciPy's compressed ECG demonstration data are omitted. PhotoFace
+does not use those features. Face Detector and Face Landmarks Detector retain
+their complete original TFLite flatbuffer graphs and weights; only their empty
+22-byte ZIP end records were removed. No associated files or weights were removed
+from the active models. Original/new hashes are in LEGAL/MODEL-PACKAGING.json.
+Runtime native code binaries are unchanged; model container packaging is modified.
+
+PhotoFace 0.2.0-rc.1 additional model: Google's Hair Segmenter, float32, version 1.
+Apache License 2.0; the full license is in LEGAL/Apache-2.0.txt. Model card:
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20-%20Hair%20Segmentation.pdf
+Origin and original SHA256 are in LEGAL/hair-model-origin.json.
+The original TFLite graph and its associated labels.txt are openly unpacked as
+Runtime/models/hair_segmenter.tflite and hair_segmenter.labels.txt. Metadata and
+hashes are in hair_segmenter.metadata.json. They are reconstructed in memory to
+the exact original model bytes, with checksum verification; no weights or labels
+are modified. No model download occurs when installing or running PhotoFace.

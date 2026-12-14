@@ -1,0 +1,19 @@
+{
+  "name": "FaceProbe",
+  "version": "1.0.0",
+  "description": "",
+  "author": "",
+  "entry": "index.html",
+  "display": {
+    "width": 1920,
+    "height": 1080,
+    "transparent": true,
+    "input_policy": "overlay"
+  },
+  "triggers": [
+    {
+      "id": "photoface-editor",
+      "type": "always_on"
+    }
+  ]
+}

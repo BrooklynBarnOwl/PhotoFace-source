@@ -1,0 +1,128 @@
+[
+  {
+    "name": "absl-py",
+    "version": "2.5.1",
+    "license": "Apache-2.0",
+    "licenseFiles": [
+      "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/absl_py-2.5.1.dist-info/licenses/LICENSE"
+    ],
+    "modified": false,
+    "projectURLs": [
+      "Changelog, https://github.com/abseil/abseil-py/blob/main/CHANGELOG.md",
+      "Documentation, https://abseil.io/docs/python/",
+      "Issues, https://github.com/abseil/abseil-py/issues",
+      "Source, https://github.com/abseil/abseil-py"
+    ],
+    "homePage": null
+  },
+  {
+    "name": "attrs",
+    "version": "26.1.0",
+    "license": "MIT",
+    "licenseFiles": [
+      "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/attrs-26.1.0.dist-info/licenses/LICENSE"
+    ],
+    "modified": false,
+    "projectURLs": [
+      "Documentation, https://www.attrs.org/",
+      "Changelog, https://www.attrs.org/en/stable/changelog.html",
+      "GitHub, https://github.com/python-attrs/attrs",
+      "Funding, https://github.com/sponsors/hynek",
+      "Tidelift, https://tidelift.com/subscription/pkg/pypi-attrs?utm_source=pypi-attrs&utm_medium=pypi"
+    ],
+    "homePage": null
+  },
+  {
+    "name": "flatbuffers",
+    "version": "25.12.19",
+    "license": "Apache-2.0",
+    "licenseFiles": [
+      "LEGAL/Apache-2.0.txt"
+    ],
+    "modified": false,
+    "projectURLs": [
+      "Documentation, https://google.github.io/flatbuffers/",
+      "Source, https://github.com/google/flatbuffers"
+    ],
+    "homePage": "https://google.github.io/flatbuffers/"
+  },
+  {
+    "name": "mediapipe",
+    "version": "0.10.21",
+    "license": "Apache-2.0",
+    "licenseFiles": [
+      "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/mediapipe-0.10.21.dist-info/LICENSE"
+    ],
+    "modified": true,
+    "projectURLs": [],
+    "homePage": "https://github.com/google/mediapipe",
+    "packagingModifications": "See LEGAL/MODEL-PACKAGING.json and THIRD-PARTY-NOTICES.txt"
+  },
+  {
+    "name": "numpy",
+    "version": "1.26.4",
+    "license": "BSD-3-Clause AND bundled third-party licenses",
+    "licenseFiles": [
+      "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/numpy-1.26.4.dist-info/LICENSE.txt"
+    ],
+    "modified": false,
+    "projectURLs": [
+      "Homepage, https://numpy.org",
+      "Documentation, https://numpy.org/doc/",
+      "Source, https://github.com/numpy/numpy",
+      "Download, https://pypi.org/project/numpy/#files",
+      "Tracker, https://github.com/numpy/numpy/issues",
+      "Release notes, https://numpy.org/doc/stable/release"
+    ],
+    "homePage": "https://numpy.org"
+  },
+  {
+    "name": "pillow",
+    "version": "13.0.0",
+    "license": "MIT-CMU AND bundled third-party licenses",
+    "licenseFiles": [
+      "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/pillow-13.0.0.dist-info/licenses/LICENSE"
+    ],
+    "modified": false,
+    "projectURLs": [
+      "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+      "Changelog, https://github.com/python-pillow/Pillow/releases",
+      "Documentation, https://pillow.readthedocs.io",
+      "Funding, https://tidelift.com/lifter/search/pypi/pillow",
+      "Homepage, https://python-pillow.org",
+      "Mastodon, https://fosstodon.org/@pillow",
+      "Security, https://pillow.readthedocs.io/en/stable/handbook/security.html",
+      "Source, https://github.com/python-pillow/Pillow"
+    ],
+    "homePage": null
+  },
+  {
+    "name": "protobuf",
+    "version": "4.25.9",
+    "license": "BSD-3-Clause",
+    "licenseFiles": [
+      "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/protobuf-4.25.9.dist-info/LICENSE"
+    ],
+    "modified": true,
+    "projectURLs": [],
+    "homePage": "https://developers.google.com/protocol-buffers/"
+  },
+  {
+    "name": "scipy",
+    "version": "1.14.1",
+    "license": "BSD-3-Clause AND bundled third-party licenses",
+    "licenseFiles": [
+      "payload/UE4SS/PhotoFaceAccess/Runtime/face-deps/scipy-1.14.1.dist-info/LICENSE.txt"
+    ],
+    "modified": true,
+    "projectURLs": [
+      "Homepage, https://scipy.org/",
+      "Documentation, https://docs.scipy.org/doc/scipy/",
+      "Source, https://github.com/scipy/scipy",
+      "Download, https://github.com/scipy/scipy/releases",
+      "Tracker, https://github.com/scipy/scipy/issues"
+    ],
+    "homePage": "https://scipy.org/",
+    "packagingModifications": "See LEGAL/MODEL-PACKAGING.json and THIRD-PARTY-NOTICES.txt"
+  }
+]

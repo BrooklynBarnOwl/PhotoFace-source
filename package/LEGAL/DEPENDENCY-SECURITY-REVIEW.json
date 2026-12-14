@@ -1,0 +1,76 @@
+{
+  "scope": "PyPI version advisories on 2026-10-25; not a complete binary or native-library security guarantee",
+  "packages": [
+    {
+      "name": "absl-py",
+      "version": "2.5.1",
+      "advisories": [],
+      "localMitigation": null
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0",
+      "advisories": [],
+      "localMitigation": null
+    },
+    {
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "advisories": [],
+      "localMitigation": null
+    },
+    {
+      "name": "mediapipe",
+      "version": "0.10.21",
+      "advisories": [],
+      "localMitigation": null
+    },
+    {
+      "name": "numpy",
+      "version": "1.26.4",
+      "advisories": [],
+      "localMitigation": null
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "advisories": [],
+      "localMitigation": null
+    },
+    {
+      "name": "protobuf",
+      "version": "4.25.9",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-1805",
+          "aliases": [
+            "CVE-2026-0994",
+            "GHSA-7gcm-g887-7qv7"
+          ],
+          "fixedIn": [
+            "5.29.6",
+            "6.33.5"
+          ]
+        },
+        {
+          "id": "GHSA-7gcm-g887-7qv7",
+          "aliases": [
+            "CVE-2026-0994",
+            "PYSEC-2026-1805"
+          ],
+          "fixedIn": [
+            "6.33.5",
+            "5.29.6"
+          ]
+        }
+      ],
+      "localMitigation": "Upstream nested-Any recursion fix backported and regression tested"
+    },
+    {
+      "name": "scipy",
+      "version": "1.14.1",
+      "advisories": [],
+      "localMitigation": null
+    }
+  ]
+}

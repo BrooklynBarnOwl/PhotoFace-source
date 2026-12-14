@@ -1,0 +1,11 @@
+{
+  "Apache-2.0.txt": "Unmodified license text from the official mediapipe 0.10.21 wheel; its hash is in the release manifest",
+  "OpenCV-3.4.10-LICENSE.txt": "https://raw.githubusercontent.com/opencv/opencv/3.4.10/LICENSE",
+  "OpenSSL-3.5.8-LICENSE.txt": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.8/LICENSE.txt",
+  "CPython-3.12-other-licenses.rst": "https://raw.githubusercontent.com/python/cpython/v3.12.14/Doc/license.rst",
+  "libffi-LICENSE.txt": "https://raw.githubusercontent.com/libffi/libffi/v3.4.4/LICENSE",
+  "Expat-COPYING.txt": "https://raw.githubusercontent.com/python/cpython/v3.12.14/Modules/expat/COPYING",
+  "LGPL-2.1.txt": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt",
+  "GCC-runtime-exception-3.1.txt": "https://raw.githubusercontent.com/gcc-mirror/gcc/releases/gcc-10.3.0/COPYING.RUNTIME",
+  "Tcl-license.terms": "https://raw.githubusercontent.com/tcltk/tcl/core-8-6-branch/license.terms"
+}

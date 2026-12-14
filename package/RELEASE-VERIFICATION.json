@@ -1,0 +1,258 @@
+{
+  "version": "0.2.0-rc.1",
+  "date": "2026-11-01",
+  "game_build": "20261027.16617.W",
+  "face_game_test": {
+    "head": "M_Head08",
+    "context": "3:2",
+    "original_restored": true,
+    "runs": [
+      {
+        "run": "cold",
+        "seconds": 763.453,
+        "error": null,
+        "committed": true,
+        "vector_count": 200,
+        "mode": "native_multiview_sliders",
+        "views_used": 3,
+        "cached_result_replayed": false,
+        "cached_proposal_validated": false,
+        "measured_ratio_error_reduction_percent": 27.08945037402672,
+        "all_original_fields_restored": true
+      },
+      {
+        "run": "result_replay",
+        "seconds": 27.86,
+        "error": null,
+        "committed": true,
+        "vector_count": 202,
+        "mode": "render_validated_result_replay",
+        "views_used": 3,
+        "cached_result_replayed": true,
+        "cached_proposal_validated": false,
+        "measured_ratio_error_reduction_percent": 29.876279709345216,
+        "all_original_fields_restored": true
+      }
+    ]
+  },
+  "hair_game_test": {
+    "matching": {
+      "mode": "local_game_hairstyle_selection",
+      "styles_scored": 88,
+      "views": 3,
+      "baseline_scores": [
+        0.3376682862096273,
+        0.37272087962501843,
+        0.2744874496240518
+      ],
+      "baseline_mean": 0.3282922051528992,
+      "ranking": [
+        {
+          "base_id": "M_Hair_M_013",
+          "mesh_id": "M_Hair_M_013",
+          "front_score": 0.2272327105546318,
+          "per_view_scores": [
+            0.22407330279050397,
+            0.2907221329998152,
+            0.29440014098779566
+          ],
+          "mean_score": 0.2697318589260383
+        },
+        {
+          "base_id": "M_Hair_S_015",
+          "mesh_id": "M_Hair_S_015",
+          "front_score": 0.24977239733274303,
+          "per_view_scores": [
+            0.25050556613590413,
+            0.328627170843807,
+            0.23739052189562093
+          ],
+          "mean_score": 0.2721744196251107
+        },
+        {
+          "base_id": "M_Hair_M_011",
+          "mesh_id": "M_Hair_M_011",
+          "front_score": 0.23783891933058376,
+          "per_view_scores": [
+            0.2372175328239936,
+            0.28869908351233964,
+            0.2978270698688794
+          ],
+          "mean_score": 0.2745812287350709
+        },
+        {
+          "base_id": "M_Hair_M_007",
+          "mesh_id": "M_Hair_M_007",
+          "front_score": 0.2468834541390258,
+          "per_view_scores": [
+            0.24916550471120125,
+            0.3098612156920123,
+            0.30856825352220607
+          ],
+          "mean_score": 0.28919832464180656
+        },
+        {
+          "base_id": "M_Hair_SS_003",
+          "mesh_id": "M_Hair_SS_003",
+          "front_score": 0.26128603418034413,
+          "per_view_scores": [
+            0.2603868176741412,
+            0.3320251310175898,
+            0.2766061226128621
+          ],
+          "mean_score": 0.2896726904348644
+        }
+      ],
+      "confirmations": [
+        {
+          "mesh_id": "M_Hair_M_013",
+          "scores": [
+            [
+              0.22703184786673958,
+              0.2926640157631545,
+              0.2952660324559282
+            ],
+            [
+              0.23114162182052345,
+              0.28949556836516377,
+              0.29434585095178967
+            ]
+          ],
+          "accepted": true
+        }
+      ],
+      "selected": {
+        "base_id": "M_Hair_M_013",
+        "mesh_id": "M_Hair_M_013",
+        "front_score": 0.2272327105546318,
+        "per_view_scores": [
+          0.22407330279050397,
+          0.2907221329998152,
+          0.29440014098779566
+        ],
+        "mean_score": 0.2697318589260383
+      },
+      "applied": true,
+      "seconds": 212.406,
+      "validation_only": false,
+      "original_material_parameters_preserved": true,
+      "added_style_material_parameters": [
+        "s:2ndColorPosition",
+        "s:2ndColorSharpen"
+      ]
+    },
+    "face_and_material_fields_preserved": true,
+    "face_edit_does_not_break_hair": true,
+    "seconds": 213.891,
+    "error": null,
+    "all_original_fields_restored": true
+  },
+  "ui_game_test": {
+    "passed": true,
+    "clean_actual_install": true,
+    "portable_worker_auto_started": true,
+    "file_picker_open_and_cancel": true,
+    "three_photos_selected_and_analyzed": true,
+    "languages_visually_checked": [
+      "ru-RU",
+      "pt-BR"
+    ],
+    "all_15_locale_catalogs_structurally_checked": true,
+    "panel_with_all_buttons_fits_1920x1080": true,
+    "hair_match_started_before_any_face_fit": true,
+    "hair_cancel_during_catalogue_scan_restored_all_fields": true,
+    "face_match_button_and_cancel_restored_all_fields": true,
+    "all_original_fields_restored": true,
+    "hair_renderer_restored": true,
+    "pose_lease_cleared": true,
+    "scope": "Actual UI input and installed packaged worker; full fitting/replay and hairstyle apply/undo tested separately"
+  },
+  "native_activation": {
+    "native_sha256": "311296621cdf841f3e41449a220f21047a392dd6653b2dd56141be8fdbf68091",
+    "official_mod_validation": true,
+    "disable_enable_cycle": true,
+    "game_build": "20261027.16617.W",
+    "lua_diagnostic_popup": false,
+    "passed": true,
+    "clean_install": true
+  },
+  "installer_tests": {
+    "running_game_guard": true,
+    "full_install_and_face_hair_runtime_selftest": true,
+    "existing_install_preserved": true,
+    "uninstall_and_other_mod_preservation": true,
+    "corrupt_source_refused": true,
+    "partial_failure_backup": true,
+    "unicode_and_space_paths": true,
+    "test_scope": "Isolated fixture paths; game-process guard bypassed only in that fixture",
+    "steps": [
+      {
+        "step": "Install.ps1",
+        "exit_code": 1,
+        "expected_success": false
+      },
+      {
+        "step": "Install.ps1",
+        "exit_code": 0,
+        "expected_success": true
+      },
+      {
+        "step": "Install.ps1",
+        "exit_code": 1,
+        "expected_success": false
+      },
+      {
+        "step": "Uninstall.ps1",
+        "exit_code": 0,
+        "expected_success": true
+      },
+      {
+        "step": "Install.ps1",
+        "exit_code": 1,
+        "expected_success": false
+      },
+      {
+        "step": "injected-failure.ps1",
+        "exit_code": 1,
+        "expected_success": false
+      }
+    ]
+  },
+  "actual_clean_install": {
+    "previous_installation_preserved_outside_active_mods": true,
+    "clean_actual_install": true,
+    "bundled_face_and_hair_selftest": true,
+    "scope": "Actual game and redirected Documents paths; fresh PhotoFace directories"
+  },
+  "actual_final_native_face_transactions": {
+    "base_head": "M_Head04",
+    "context": "3:2",
+    "game_build": "20261027.16617.W",
+    "official_mod_validation_and_disable_enable_completed": true,
+    "loader_resolved_editor_component": true,
+    "vector_rollback": true,
+    "commit_undo": true,
+    "watchdog_seconds": 30.797,
+    "watchdog_restored": true,
+    "all_original_face_fields_restored": true
+  },
+  "hair_commit_undo": {
+    "commit_survives_trial_cleanup": true,
+    "face_and_materials_unchanged": true,
+    "all_original_fields_restored": true,
+    "duplicate_undo_rejected": true,
+    "final_restore_differences": []
+  },
+  "hair_failure_watchdog": {
+    "invalid_candidate_rejected": true,
+    "error_rollback_differences": [],
+    "watchdog_wait_seconds": 21.0,
+    "watchdog_restore_differences": [],
+    "final_restore_differences": []
+  },
+  "native_script_sha256": "311296621cdf841f3e41449a220f21047a392dd6653b2dd56141be8fdbf68091",
+  "independent_pc_full_fit": false,
+  "nexus_uploaded": false,
+  "automatic_head_preset_or_hair_color_selection": false,
+  "scope": "Full face/hair tests used packaged Python/dependencies and staged worker. A clean installation into the actual game was then tested for UI, activation and transactions; installer failure tests used isolated fixture paths. No independent-PC certification. Geometry error reduction is not identity similarity."
+}
