@@ -71,4 +71,8 @@ PhotoFace has no compiled code of its own. The ZIP bundles a trimmed CPython 3.1
 
 ## Credits and permissions
 
-This is a community patch of PhotoFace 0.2.0-rc.1. The original mod belongs to its author. Please read [PHOTOFACE-PERMISSIONS.txt](package/PHOTOFACE-PERMISSIONS.txt) before you reupload or modify it. Third-party licences are in [THIRD-PARTY-NOTICES.txt](package/THIRD-PARTY-NOTICES.txt) and [LEGAL](package/LEGAL).
+This is an unofficial community port of PhotoFace 0.2.0-rc.1. It is not published or endorsed by the original author. All credit for the original mod goes to them; this port only adds the changes listed above.
+
+**If you are the original author** and want this taken down or changed, open an [issue](https://github.com/BrooklynBarnOwl/PhotoFace-source/issues) and it will be done.
+
+Please read [PHOTOFACE-PERMISSIONS.txt](package/PHOTOFACE-PERMISSIONS.txt) before you reupload or modify it. Third-party licences are in [THIRD-PARTY-NOTICES.txt](package/THIRD-PARTY-NOTICES.txt) and [LEGAL](package/LEGAL).
